@@ -1,0 +1,79 @@
+PatientID,Age,AgeGroup,Gender,Diagnosis,TreatmentType,AdmissionMonth,DaysInHospital,TotalBill,DailyCost,RecoveryRating
+P1001,83,Senior,Male,Hypertension,Physical Therapy,April,10,10792.6,1079.26,6.3
+P1002,68,Senior,Female,Hypertension,Medication,April,10,9565.85,956.59,7.4
+P1003,56,Adult,Male,Flu,Counseling,July,12,11420.92,951.74,7.1
+P1004,39,Adult,Male,Hypertension,Counseling,August,11,9943.9,903.99,6.0
+P1005,58,Adult,Female,Diabetes,Medication,June,9,7886.72,876.3,5.7
+P1006,76,Senior,Female,Asthma,Medication,January,9,8787.17,976.35,4.7
+P1007,68,Senior,Male,Covid-19,Medication,November,8,8387.7,1048.46,4.2
+P1008,62,Senior,Female,Hypertension,Physical Therapy,February,13,11101.29,853.95,5.6
+P1009,35,Adult,Male,Hypertension,Surgery,August,14,12721.85,908.7,5.6
+P1010,60,Senior,Female,Asthma,Physical Therapy,November,11,10099.04,918.09,6.2
+P1011,26,Adult,Female,Asthma,Surgery,May,17,16204.56,953.21,5.6
+P1012,7,Child,Female,Diabetes,Surgery,April,16,14145.09,884.07,5.0
+P1013,77,Senior,Female,Flu,Physical Therapy,August,9,8060.49,895.61,6.0
+P1014,53,Adult,Male,Diabetes,Surgery,September,14,13976.93,998.35,6.5
+P1015,25,Adult,Male,Covid-19,Physical Therapy,May,12,10548.34,879.03,5.7
+P1016,90,Senior,Male,Asthma,Counseling,February,9,9947.23,1105.25,4.8
+P1017,77,Senior,Male,Asthma,Medication,October,8,8036.96,1004.62,5.8
+P1018,86,Senior,Female,Covid-19,Medication,June,9,9123.08,1013.68,4.9
+P1019,55,Adult,Male,Flu,Physical Therapy,December,14,12396.92,885.49,6.9
+P1020,73,Senior,Male,Flu,Counseling,May,10,10897.52,1089.75,5.2
+P1021,61,Senior,Female,Covid-19,Physical Therapy,November,12,10721.51,893.46,5.3
+P1022,41,Adult,Male,Hypertension,Medication,February,10,10612.53,1061.25,3.8
+P1023,88,Senior,Female,Diabetes,Surgery,October,14,14507.07,1036.22,6.2
+P1024,31,Adult,Male,Asthma,Physical Therapy,October,10,11542.09,1154.21,5.1
+P1025,81,Senior,Male,Covid-19,Medication,March,15,11364.64,757.64,5.4
+P1026,71,Senior,Female,Flu,Medication,September,10,9887.05,988.7,6.5
+P1027,79,Senior,Male,Hypertension,Medication,February,8,7812.43,976.55,5.5
+P1028,33,Adult,Male,Hypertension,Surgery,July,16,15455.79,965.99,6.7
+P1029,29,Adult,Female,Covid-19,Counseling,June,9,9897.89,1099.77,4.7
+P1030,19,Adult,Male,Hypertension,Physical Therapy,February,10,10205.36,1020.54,6.2
+P1031,16,Child,Female,Flu,Counseling,October,13,11662.37,897.11,5.6
+P1032,44,Adult,Male,Diabetes,Surgery,August,14,11715.78,836.84,5.9
+P1033,9,Child,Male,Diabetes,Surgery,May,13,13022.11,1001.7,6.7
+P1034,24,Adult,Female,Hypertension,Medication,June,9,8384.63,931.63,5.1
+P1035,87,Senior,Male,Hypertension,Surgery,August,11,10895.45,990.5,5.9
+P1036,87,Senior,Female,Asthma,Medication,April,12,11686.19,973.85,5.9
+P1037,8,Child,Male,Hypertension,Counseling,November,13,10410.66,800.82,5.8
+P1038,47,Adult,Female,Asthma,Counseling,January,9,10572.28,1174.7,5.5
+P1039,37,Adult,Male,Covid-19,Physical Therapy,January,12,11452.32,954.36,5.6
+P1040,8,Child,Male,Hypertension,Surgery,May,14,14785.65,1056.12,4.9
+P1041,30,Adult,Female,Covid-19,Physical Therapy,September,9,9635.92,1070.66,6.7
+P1042,39,Adult,Female,Hypertension,Surgery,October,12,13673.71,1139.48,4.6
+P1043,22,Adult,Female,Diabetes,Physical Therapy,February,10,10150.55,1015.05,4.7
+P1044,71,Senior,Female,Asthma,Surgery,February,10,9398.67,939.87,5.7
+P1045,81,Senior,Female,Flu,Surgery,November,15,13447.18,896.48,5.0
+P1046,19,Adult,Male,Asthma,Counseling,May,10,9560.1,956.01,7.0
+P1047,88,Senior,Female,Asthma,Counseling,January,9,9022.96,1002.55,6.3
+P1048,29,Adult,Female,Asthma,Medication,May,8,8192.52,1024.07,7.1
+P1049,61,Senior,Male,Diabetes,Counseling,October,13,11438.19,879.86,5.8
+P1050,79,Senior,Female,Hypertension,Medication,April,10,10321.94,1032.19,3.7
+P1051,40,Adult,Female,Diabetes,Counseling,June,12,10915.74,909.64,5.8
+P1052,45,Adult,Male,Diabetes,Surgery,August,14,13086.14,934.72,6.6
+P1053,72,Senior,Male,Hypertension,Counseling,June,12,11068.6,922.38,7.4
+P1054,9,Child,Male,Flu,Physical Therapy,August,9,9537.98,1059.78,6.5
+P1055,45,Adult,Male,Asthma,Surgery,November,10,10858.64,1085.86,7.7
+P1056,76,Senior,Male,Hypertension,Surgery,January,12,14144.12,1178.68,6.8
+P1057,41,Adult,Female,Hypertension,Surgery,May,12,10992.53,916.04,6.0
+P1058,62,Senior,Female,Covid-19,Medication,July,10,9722.9,972.29,4.3
+P1059,57,Adult,Female,Asthma,Physical Therapy,September,12,12240.77,1020.06,6.1
+P1060,81,Senior,Male,Asthma,Surgery,April,10,11970.69,1197.07,8.0
+P1061,83,Senior,Female,Covid-19,Counseling,February,11,9471.41,861.04,6.1
+P1062,76,Senior,Female,Asthma,Physical Therapy,July,10,10664.81,1066.48,6.3
+P1063,44,Adult,Female,Flu,Physical Therapy,October,12,10890.76,907.56,6.3
+P1064,72,Senior,Female,Flu,Counseling,May,9,9964.18,1107.13,4.0
+P1065,53,Adult,Male,Hypertension,Medication,June,9,8554.26,950.47,5.7
+P1066,30,Adult,Female,Hypertension,Surgery,April,11,10732.29,975.66,6.8
+P1067,42,Adult,Male,Diabetes,Physical Therapy,June,9,9285.54,1031.73,5.9
+P1068,79,Senior,Female,Covid-19,Physical Therapy,January,12,12624.58,1052.05,6.4
+P1069,43,Adult,Male,Covid-19,Counseling,November,9,9374.61,1041.62,4.1
+P1070,37,Adult,Female,Asthma,Physical Therapy,February,9,11772.57,1308.06,6.4
+P1071,8,Child,Female,Covid-19,Counseling,September,11,11862.68,1078.43,6.1
+P1072,55,Adult,Female,Asthma,Counseling,January,10,10121.68,1012.17,6.2
+P1073,47,Adult,Female,Flu,Counseling,January,11,10215.82,928.71,4.7
+P1074,46,Adult,Male,Covid-19,Counseling,June,16,13277.59,829.85,5.6
+P1075,50,Adult,Female,Hypertension,Counseling,November,9,8564.74,951.64,6.2
+P1076,85,Senior,Male,Covid-19,Surgery,August,14,12628.56,902.04,7.6
+P1077,81,Senior,Male,Asthma,Surgery,November,15,13859.2,923.95,5.4
+P1078,69,Senior,Female,Hypertension,Counseling,September,11,10554.69,959.52,5.7
